@@ -1,0 +1,2 @@
+DevOps Git Workflow
+Final content after resolving the merge conflict.
